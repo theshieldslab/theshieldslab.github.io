@@ -2,8 +2,10 @@
 title: "BACTH (Bacterial Adenylate Cyclase Two-Hybrid) System"
 category: "Genetics & Cloning"
 updated: 2026-12-20
-summary: "There are several stages to this protocol: cloning genes of interest into the two adenylate cyclase plasmids (**pUT18C** and **pKT25**), preparation of competent *E. coli* BTH101, and screening for β-galactosidase activity after co-transformation in *E. coli* BTH101. All core steps follow the protocol provided by Euromedex."
+summary: "Clone genes into pUT18C/pKT25, co-transform E. coli BTH101, and screen for protein–protein interactions on M9-gluc X-gal plates."
 ---
+
+There are several stages to this protocol: cloning genes of interest into the two adenylate cyclase plasmids (**pUT18C** and **pKT25**), preparation of competent *E. coli* BTH101, and screening for β-galactosidase activity after co-transformation in *E. coli* BTH101. All core steps follow the protocol provided by Euromedex.
 
 ## Reagents
 

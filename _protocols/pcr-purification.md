@@ -2,8 +2,10 @@
 title: "PCR Purification (QIAquick Kit)"
 category: "DNA & Molecular Biology"
 updated: 2026-12-20
-summary: "This protocol is designed to purify single- or double-stranded DNA fragments from PCR. Fragments ranging from **100 bp to 10 kb** are purified from primers, nucleotides, polymerases, and salts using QIAquick spin columns in a microcentrifuge."
+summary: "Purify single- or double-stranded PCR products (100 bp to 10 kb) from primers, nucleotides, polymerases, and salts."
 ---
+
+This protocol is designed to purify single- or double-stranded DNA fragments from PCR. Fragments ranging from **100 bp to 10 kb** are purified from primers, nucleotides, polymerases, and salts using QIAquick spin columns in a microcentrifuge.
 
 ## Procedure
 
