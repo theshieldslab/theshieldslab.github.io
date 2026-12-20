@@ -10,7 +10,7 @@ Quantify *Streptococcus mutans* transformation efficiency via XIP-induced natura
 ## Reagents
 
 - **20 µM XIP:** Dilute **1:100** from a `2 mM` stock (see [Common Stock Solutions & Buffers](/protocols/stock-solutions-buffers/))
-- **Defined medium:** [Chemically Defined Medium (CDM)](/protocols/chemically-defined-medium/) *(or FMC supplemented with 25 mM glucose)*
+- **Defined medium:** [Chemically Defined Medium (CDM)](/protocols/chemically-defined-medium/) or [FMC](/protocols/fmc-recipe/) *(20–25 mM glucose)*
 - **Plasmid DNA:** e.g., `pIB184` (Ermʳ)
 
 ## Procedure
