@@ -288,6 +288,11 @@
     border-collapse: collapse;
     margin: 1em 0 1.4em;
     font-size: 0.9em;
+    border: 1px solid $border-color;
+
+    thead {
+      background: #24333b;
+    }
 
     th,
     td {
@@ -297,8 +302,15 @@
     }
 
     th {
-      background: rgba(255, 255, 255, 0.06);
+      background: #24333b;
       color: #fff;
+    }
+
+    code {
+      border-color: rgba(255, 255, 255, 0.2);
+      background: rgba(0, 0, 0, 0.25);
+      color: #dce9f5;
+      word-break: break-word;
     }
   }
 }
@@ -429,5 +441,22 @@
     background: #f7f7f7 !important;
     color: #111 !important;
     border-left: 3pt solid #333 !important;
+  }
+
+  .protocol-body table thead,
+  .protocol-body table th {
+    background: #ececec !important;
+    color: #000 !important;
+  }
+
+  .protocol-body table td,
+  .protocol-body table th {
+    border-color: #bbb !important;
+  }
+
+  .protocol-body table code {
+    background: transparent !important;
+    border: 0 !important;
+    color: #111 !important;
   }
 }
