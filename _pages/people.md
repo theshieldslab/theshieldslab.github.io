@@ -2,6 +2,7 @@
 layout: archive
 permalink: /people/
 title: People
+hide_title: true
 author_profile: true
 ---
 ### Robert Shields - Assistant Professor     
