@@ -36,8 +36,13 @@ In the spring of 2024, I started my Master's in Biology with research focused on
 
 ## Undergraduate Students
 ---
-### Kelvin Gonzalez - B.S. Microbiology and Health Education<br />
-I’m an undergraduate student at the University of Florida double majoring in Microbiology and Health Education. I joined the Shields Lab in Fall 2025. I’ve always been interested in research, and after working in a fruit fly genetics lab and completing a summer research program at the NYU College of Dentistry, I fell in love with it and wanted to continue doing research that connects more to my interests in dentistry. In my free time, I enjoy running, crocheting, and watching movies. After graduation, I plan to attend dental school and continue doing research there.
+<div class="person-card">
+  <img class="person-photo" src="/images/kelvin_gonzalez.jpg" alt="Kelvin Gonzalez" style="object-position: 50% 42%;" loading="lazy">
+  <div class="person-info">
+    <h3>Kelvin Gonzalez - B.S. Microbiology and Health Education</h3>
+    <p>I’m an undergraduate student at the University of Florida double majoring in Microbiology and Health Education. I joined the Shields Lab in Fall 2025. I’ve always been interested in research, and after working in a fruit fly genetics lab and completing a summer research program at the NYU College of Dentistry, I fell in love with it and wanted to continue doing research that connects more to my interests in dentistry. In my free time, I enjoy running, crocheting, and watching movies. After graduation, I plan to attend dental school and continue doing research there.</p>
+  </div>
+</div>
 
 ## Alumni
 ---
