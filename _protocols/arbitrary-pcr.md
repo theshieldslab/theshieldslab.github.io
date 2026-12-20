@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Two-round nested arbitrary-primed PCR for mapping transposon insertion sites and sending amplicons for sequencing."
 ---
 
-Nested two-round arbitrary PCR protocol for mapping transposon insertion sites.
-
 ## Primers
 
 | Primer | Sequence (5' → 3') | Role |

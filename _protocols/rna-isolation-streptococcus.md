@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Simplified phenol/bead-beating + RNeasy column protocol for total RNA isolation from S. mutans (also tested in S. gordonii)."
 ---
 
-Simplified protocol for total RNA isolation from *Streptococcus mutans* (also works well on *S. gordonii*).
-
 ## Procedure
 
 1. Harvest cells from **10–15 mL** mid-exponential phase culture (`OD600 = 0.5`) by centrifugation (**5 min, 4,000 RPM**) and immediately suspend in **1 mL bacterial RNAprotect**, followed by a **5 min incubation at room temperature**.

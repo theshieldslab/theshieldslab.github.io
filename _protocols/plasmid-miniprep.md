@@ -2,10 +2,8 @@
 title: "Plasmid DNA isolation (Qiagen Miniprep kit)"
 category: "DNA & Molecular Biology"
 updated: 2026-12-20
-summary: "Purification of up to 20 µg of high-copy plasmid DNA from 1–5 ml overnight cultures of E. coli in LB medium."
+summary: "This protocol is designed for purification of up to 20 µg of high-copy plasmid DNA from 1–5 ml overnight cultures of *E. coli* in LB (Luria-Bertani) medium."
 ---
-
-This protocol is designed for purification of up to 20 µg of high-copy plasmid DNA from 1–5 ml overnight cultures of *E. coli* in LB (Luria-Bertani) medium.
 
 ## Procedure
 
