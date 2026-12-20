@@ -2,10 +2,8 @@
 title: "QIAquick Gel Extraction"
 category: "DNA & Molecular Biology"
 updated: 2026-12-20
-summary: "Extract and purify DNA fragments (70 bp to 10 kb) from standard or low-melt agarose gels (up to 400 mg agarose per column)."
+summary: "This protocol is designed to extract and purify DNA of **70 bp to 10 kb** from standard or low-melt agarose gels in TAE or TBE buffer. Up to **400 mg agarose** can be processed per spin column."
 ---
-
-This protocol is designed to extract and purify DNA of **70 bp to 10 kb** from standard or low-melt agarose gels in TAE or TBE buffer. Up to **400 mg agarose** can be processed per spin column.
 
 ## Procedure
 
