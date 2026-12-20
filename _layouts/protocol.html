@@ -1,0 +1,36 @@
+---
+layout: default
+---
+
+<div class="wiki-wrap">
+  <article class="protocol-doc">
+    <div class="protocol-topbar no-print">
+      <a class="protocol-back" href="{{ '/protocols/' | relative_url }}">&larr; All Protocols</a>
+      <button type="button" class="protocol-print-btn" onclick="window.print()">Print Bench Copy</button>
+    </div>
+
+    <header class="protocol-header">
+      <div class="protocol-meta">
+        {% if page.category %}
+          <span class="protocol-badge">{{ page.category }}</span>
+        {% endif %}
+        {% if page.updated %}
+          <span class="protocol-updated">Updated {{ page.updated | date: "%b %-d, %Y" }}</span>
+        {% endif %}
+      </div>
+      <h1 class="protocol-title">{{ page.title }}</h1>
+      {% if page.summary %}
+        <p class="protocol-summary">{{ page.summary }}</p>
+      {% endif %}
+    </header>
+
+    <div class="protocol-body">
+      {{ content }}
+    </div>
+
+    <footer class="protocol-footer no-print">
+      <a class="protocol-back" href="{{ '/protocols/' | relative_url }}">&larr; All Protocols</a>
+      <a class="protocol-edit" href="https://github.com/theshieldslab/theshieldslab.github.io/edit/master/{{ page.path }}" target="_blank" rel="noopener">Edit on GitHub</a>
+    </footer>
+  </article>
+</div>

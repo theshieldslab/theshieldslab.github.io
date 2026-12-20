@@ -197,6 +197,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  protocols:
+    output: true
+    permalink: /protocols/:name/
 
 
 # Defaults
@@ -254,6 +257,13 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # _protocols
+  - scope:
+      path: ""
+      type: protocols
+    values:
+      layout: protocol
+      author_profile: false
 
 # Sass/SCSS
 sass:
