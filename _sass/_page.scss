@@ -118,6 +118,34 @@
   }
 }
 
+/* two-column photo gallery grid (stacks to 1 column on phones) */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
+  align-items: start;
+  margin-top: 1em;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+
+    img {
+      margin: 0;
+    }
+  }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
