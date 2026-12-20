@@ -9,7 +9,7 @@ There are several stages to this protocol: cloning genes of interest into the tw
 
 ## Reagents
 
-- **LB-X-gal agar:** 10 g/L Tryptone, 5 g/L Yeast Extract, 5 g/L NaCl, 1.5% agarose — autoclave, cool to 50°C, and add amp, km (if needed), and **40 µg/mL X-gal**.
+- **LB-X-gal agar:** 10 g/L Tryptone, 5 g/L Yeast Extract, 5 g/L NaCl, 1.5% agar — autoclave, cool to 50°C, and add amp, km (if needed), and **40 µg/mL X-gal**.
 - **LB Broth:** 10 g/L Tryptone, 5 g/L Yeast Extract, 5 g/L NaCl.
 - **M9-gluc agar:** *(see separate protocol)* — supplement with amp, km, and **40 µg/mL X-gal**.
 
