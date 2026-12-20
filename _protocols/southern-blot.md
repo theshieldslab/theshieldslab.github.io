@@ -27,7 +27,7 @@ Southern blotting protocol for detecting specific DNA fragments (e.g., confirmin
 
 ### I. Agarose Gel Preparation
 
-1. Isolate genomic DNA using the MasterPure Gram Positive kit.
+1. Isolate genomic DNA using [Genomic DNA Isolation from Gram-Positive Bacteria (MasterPure™ Kit)](/protocols/gram-positive-dna-isolation/).
 2. Digest **10 µg of DNA with HindIII** overnight at 37°C. *(EcoRI and SpeI did not digest S. mutans genomic DNA as effectively as HindIII.)*
 3. Run digests on a **1% agarose gel at 50 V for 3 h** with appropriate DNA size markers, stained with SYBR Safe. Photograph with a ruler alongside the gel so band positions can be identified later on the membrane.
 4. Rinse the gel with distilled water. Add **~10 vol denaturation solution** and shake for **20 min**. Replace with fresh denaturation solution and shake for a further **20 min**. *(Denaturation unzips DNA into single strands.)*
