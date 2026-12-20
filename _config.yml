@@ -87,11 +87,13 @@ author:
   location         :
   bio              : "We are a molecular microbiology lab interested in streptococcal genetics.<br><br>
                     Funding provided by:<hr>
-                    <img src='/images/NIH.png'><br><br>
-                    <img src='/images/INBRE.png'><br><br>
-                    <img src='/images/Colgate.png'><br><br>
-                    <img src='/images/ABI20v2.png'><br><br>
-                    <img src='/images/NASA.png'><br>"
+                    <div class='funding-logos'>
+                      <img src='/images/NIH.png' alt='NIH' class='funding-logo--light-bg'>
+                      <img src='/images/INBRE.png' alt='Arkansas INBRE'>
+                      <img src='/images/Colgate.png' alt='Colgate'>
+                      <img src='/images/ABI20v2.png' alt='Arkansas Biosciences Institute'>
+                      <img src='/images/NASA.png' alt='NASA'>
+                    </div>"
   employer         :
   pubmed           :
   googlescholar    :

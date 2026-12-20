@@ -22,54 +22,54 @@ The lab has moved to the University of Florida. Go Gators!
 
 ### May 2025
 Courtney Dover completed her M.S. Biology degree and graduated! Congratulations Courtney!
-<img src='/images/CDgrad.jpg' width="60%" height="60%">
+<img src='/images/CDgrad.jpg' srcset='/images/CDgrad-sm.jpg 640w, /images/CDgrad.jpg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### November 2024
 Students presented at the regional ASM meeting and the annual Arkansas INBRE meeting.\
-<img src='/images/INBRE2024.png' width="60%" height="60%">
-<img src='/images/ASMSCB2024.png' width="60%" height="60%">
+<img src='/images/INBRE2024.png' srcset='/images/INBRE2024-sm.jpg 640w, /images/INBRE2024.png 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
+<img src='/images/ASMSCB2024.png' srcset='/images/ASMSCB2024-sm.jpg 640w, /images/ASMSCB2024.png 832w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### October 2024
 The lab was awarded a 3-year R15 grant from the National Institute of Dental and Craniofacial Research!\
-<img src='/images/R15_photo.jpg' width="60%" height="60%">
+<img src='/images/R15_photo.jpg' srcset='/images/R15_photo-sm.jpg 640w, /images/R15_photo.jpg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### September 2024
 Rob was given the Arkansas Biosciences Insitute New Investigator Award for 2024. Many thanks to the ABI and Dr. Bobby McGehee.\
-<img src='/images/ABI2024.jpeg' width="60%" height="60%">
+<img src='/images/ABI2024.jpeg' srcset='/images/ABI2024-sm.jpeg 640w, /images/ABI2024.jpeg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### September 2024
 
 We were recently awarded a 5-year R01 grant from the National Institute of Dental and Craniofacial Research!\
-<img src='/images/R01_2024.jpg' width="60%" height="60%">
+<img src='/images/R01_2024.jpg' srcset='/images/R01_2024-sm.jpg 640w, /images/R01_2024.jpg 1148w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### March 2024
 We had a great time at the IADR 2024 meeting in New Orleans!
-<img src='/images/IADR_2024.jpeg' width="60%" height="60%">
+<img src='/images/IADR_2024.jpeg' srcset='/images/IADR_2024-sm.jpeg 640w, /images/IADR_2024.jpeg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### November 2023
 November was a busy month...
 
 We attended the ASM-SCB meeting in Little Rock with the Alam lab. 
-<img src='/images/ASM2023.png' width="60%" height="60%">
+<img src='/images/ASM2023.png' srcset='/images/ASM2023-sm.jpg 640w, /images/ASM2023.png 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 Sangam and Andrew attended the annual Arkansas INBRE meeting in Fayettville. 
-<img src='/images/INBRE2023.png' width="60%" height="60%">
+<img src='/images/INBRE2023.png' srcset='/images/INBRE2023-sm.jpg 640w, /images/INBRE2023.png 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### October 2023
 
 Andrew Goode, who is completing his senior honors thesis project in the lab, presented his data at the Arkansas Biosciences Institute Annual Symposium held at the Jack Stephens Spine and Neurosciences Institue, UAMS, Little Rock.
 
-<img src='/images/ABI_Andrew_2023.jpg' width="60%" height="60%">
+<img src='/images/ABI_Andrew_2023.jpg' srcset='/images/ABI_Andrew_2023-sm.jpg 640w, /images/ABI_Andrew_2023.jpg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 ### August 2023
 Jayson Smith (Nettleton High School) gained valuable hands-on research experience this summer as part of [ACS Project SEED](https://www.acs.org/education/students/highschool/seed.html). Jayson worked with Beatrice to 'knock out' three genes in S. mutans - which was a success!
 
-<img src='/images/jayson23.jpg' width="60%" height="60%">
+<img src='/images/jayson23.jpg' srcset='/images/jayson23-sm.jpg 640w, /images/jayson23.jpg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">
 
 
 ### August 2023
 
-<img src='/images/labupdate23.jpeg' width="60%" height="60%">\
+<img src='/images/labupdate23.jpeg' srcset='/images/labupdate23-sm.jpeg 640w, /images/labupdate23.jpeg 1600w' sizes='(max-width: 600px) 100vw, 60vw' width="60%" height="60%" loading="lazy">\
 \
 We've made a lot of progress organizing and equipping our lab space, as can be seen above.
 
@@ -79,19 +79,19 @@ Rob was awarded a seed grant from the [Arkansas Biosciences Institue at A-State]
 
 ### April 2023
 
-<img src='/images/create23.png' width="40%" height="40%">\
+<img src='/images/create23.png' srcset='/images/create23-sm.jpg 640w, /images/create23.png 976w' sizes='(max-width: 600px) 100vw, 40vw' width="40%" height="40%" loading="lazy">\
 \
 Courtney, Hansa, Andrew and Karen all presented at Create@STATE with Andrew and Karen winning the Dean's Award for Undergraduate Poster Presentation College of Sciences and Mathematics!
 
 ### December 2022
-<img src='/images/maipai2022.jpg' width="40%" height="40%">\
+<img src='/images/maipai2022.jpg' srcset='/images/maipai2022-sm.jpg 640w, /images/maipai2022.jpg 1600w' sizes='(max-width: 600px) 100vw, 40vw' width="40%" height="40%" loading="lazy">\
 \
 Great way to finish the year - with some food at Mai Pai. Successful year with a few pubs, grants, Beatrice starting her PhD, Shawn learning all the assays and Courtney completing her honors thesis. 2023 is going to be even bigger!
 
 ### October 2022
 We recently attended the annual meeting of the South Central branch of the American Society for Microbiology. Lots of interesting and excellent microbiology research and Shawn was able to present his work on the *S. mutans* ICE TnSmu1. 
 
-<img src='/images/ASMSCB22.jpg' width="30%" height="30%">
+<img src='/images/ASMSCB22.jpg' srcset='/images/ASMSCB22-sm.jpg 640w, /images/ASMSCB22.jpg 1600w' sizes='(max-width: 600px) 100vw, 30vw' width="30%" height="30%" loading="lazy">
 
 ### August 2022
 
@@ -101,19 +101,19 @@ Rob has been awarded a grant from [Arkansas INBRE](https://inbre.uams.edu/). It 
 
 Updated look at the lab below, we have made a lot of progress setting it up for our needs. Also check out two new preprints, with the links posted above! Spring semester was busy...Shawn King joined as a lab manager/research tech, I presented at [AR-BIC](https://aralliance.org/ar-bic/), submitted a grant to [Arkansas INBRE](https://inbre.uams.edu/) and submitted two papers.
 
-<img src='/images/302_May2022.jpg' width="50%" height="50%">
+<img src='/images/302_May2022.jpg' srcset='/images/302_May2022-sm.jpg 640w, /images/302_May2022.jpg 1600w' sizes='(max-width: 600px) 100vw, 50vw' width="50%" height="50%" loading="lazy">
 
 ### October 2021
 
 Making good progress in getting the lab up and running. We've even started collecting our first data! Shawn King, an undergraduate researcher, is testing compounds made by Dr. Alam's group in the Chemistry & Physics Department for inhibitory activity against *S. mutans*. He has a lot of compounds to test but we already have active ones...
 
-<img src='/images/Shawn_Plate1.png' width="50%" height="50%">
+<img src='/images/Shawn_Plate1.png' srcset='/images/Shawn_Plate1-sm.jpg 640w, /images/Shawn_Plate1.png 781w' sizes='(max-width: 600px) 100vw, 50vw' width="50%" height="50%" loading="lazy">
 
 ### September 2021
 
 The Shields Lab is open and slowly becoming more organized/equipped. Below is a picture showing the progress we have made in one month!
 
-<img src='/images/Labreno.png' width="70%" height="70%">
+<img src='/images/Labreno.png' srcset='/images/Labreno-sm.jpg 640w, /images/Labreno.png 1587w' sizes='(max-width: 600px) 100vw, 70vw' width="70%" height="70%" loading="lazy">
 
 ### May 2021
 

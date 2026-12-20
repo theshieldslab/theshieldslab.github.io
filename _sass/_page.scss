@@ -105,6 +105,16 @@
     margin-top: -1.5em;
     padding-left: 1.25rem;
   }
+
+  /* make inline-sized photos readable on phones without changing desktop */
+  @media (max-width: 600px) {
+    img {
+      width: 100% !important;
+      height: auto !important;
+      display: block;
+      margin: 0.75em auto;
+    }
+  }
 }
 
 .page__hero {
