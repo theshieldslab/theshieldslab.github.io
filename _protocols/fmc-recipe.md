@@ -2,8 +2,10 @@
 title: "FMC Chemically Defined Medium Recipe"
 category: "Media & Buffers"
 updated: 2026-12-20
-summary: "Complete formulation for **FMC chemically defined medium**, including stock solutions, scaling table (`50 mL` to `1 L`), and alternative carbohydrate stocks."
+summary: "Stock solutions (1–25), scaling recipes (50 mL to 1 L), and alternative carbohydrate amounts for FMC medium."
 ---
+
+Complete formulation for **FMC chemically defined medium**, including stock solutions, scaling table (`50 mL` to `1 L`), and alternative carbohydrate stocks. *(Original spreadsheet notes credited to **JK**, 2013.)*
 
 ## Part 1 — Stock Solutions (1–25)
 

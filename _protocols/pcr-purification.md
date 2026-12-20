@@ -25,6 +25,6 @@ This protocol is designed to purify single- or double-stranded DNA fragments fro
 
 8. To elute DNA, add **30 µl of water** to the center of the QIAquick membrane, let the column stand for **1 min**, and centrifuge the column for **1 min**.
 
-9. Sample is ready for Nanodrop *(see additional protocol)*.
+9. Sample is ready for Nanodrop *(see [NanoDrop DNA & RNA Quantification](/protocols/nanodrop-quantification/))*.
 
 <div class="callout-note"><p><strong>Note:</strong> It's always good to go through the Handbook provided by Qiagen with the kit before you embark on the above procedure.</p></div>

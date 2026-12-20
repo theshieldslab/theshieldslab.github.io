@@ -9,7 +9,7 @@ This protocol is designed to extract and purify DNA of **70 bp to 10 kb** from s
 
 ## Procedure
 
-1. Run plasmid digest or PCR sample on an agarose gel *(see additional protocol)*. All of the sample (e.g. **50 µL**) is usually loaded to ensure adequate recovery of the DNA. Use a comb with deep/wide wells.
+1. Run plasmid digest or PCR sample on an agarose gel *(see [Agarose Gel Electrophoresis](/protocols/agarose-gel-electrophoresis/))*. All of the sample (e.g. **50 µL**) is usually loaded to ensure adequate recovery of the DNA. Use a comb with deep/wide wells.
 
 2. Excise the DNA fragment from the agarose gel with a clean, sharp scalpel. Cut as close as possible to the DNA band to minimize gel volume. Be quick so UV light does not adversely affect the DNA sample.
 

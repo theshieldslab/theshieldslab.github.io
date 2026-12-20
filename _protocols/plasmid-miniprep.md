@@ -29,6 +29,6 @@ This protocol is designed for purification of up to 20 µg of high-copy plasmid 
 
 9. Place the QIAprep column in a clean 1.5 ml microcentrifuge tube. To elute DNA, add **35 µl Buffer EB** (10 mM Tris·Cl, pH 8.5) or water to the center of each QIAprep spin column, let stand for 1 min, and centrifuge for 1 min.
 
-10. Sample is ready for Nanodrop (see additional protocol).
+10. Sample is ready for Nanodrop *(see [NanoDrop DNA & RNA Quantification](/protocols/nanodrop-quantification/))*.
 
 <div class="callout-note"><p><strong>Note:</strong> It's always good to go through the Handbook provided by Qiagen with the kit before you embark on the above procedure.</p></div>
