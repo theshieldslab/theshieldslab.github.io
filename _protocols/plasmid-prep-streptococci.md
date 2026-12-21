@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Alkaline lysis plasmid isolation for Streptococcus spp. using lysozyme/sucrose spheroplasting, phenol/chloroform extraction, and ethanol precipitation."
 ---
 
-Isolation of plasmid DNA from *Streptococcus* spp. *(standard *E. coli* miniprep kits often give poor yields for Gram-positive bacteria)*.
-
 ## Reagents
 
 - **25% sucrose** containing **30 mg/mL lysozyme**
