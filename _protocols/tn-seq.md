@@ -9,6 +9,8 @@ There are several stages to this protocol: purifying the mariner transposase **M
 
 Adapted slightly for *S. mutans* from van Opijnen and Camilli (2010) and van Opijnen et al. (2009).
 
+<div class="callout-important"><p><strong>Strain Caution:</strong> Transposon library construction increases recombination at <code>gtfBC</code> and excision of <code>TnSmu1</code>. Verify hits by WGS and/or complementation — see <a href="/resources/ua159-strain-notes/">UA159 Lab Strain Notes</a>.</p></div>
+
 <nav class="protocol-toc no-print" aria-label="On this page">
   <span class="protocol-toc__label">Jump to:</span>
   <a href="#marc9">I. MarC9</a>

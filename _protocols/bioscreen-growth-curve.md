@@ -5,6 +5,8 @@ updated: 2026-12-20
 summary: "Automated OD600 growth curve assays in the Bioscreen C (with stress condition stock dilutions and aerobic/anaerobic setup)."
 ---
 
+<div class="callout-note"><p><strong>Strain Note:</strong> Many UA159 lab stocks harbor a spontaneous <code>perR</code> (<code>furR</code>) truncation that increases H₂O₂ and streptonigrin tolerance — see <a href="/resources/ua159-strain-notes/">UA159 Lab Strain Notes</a> before interpreting oxidative-stress growth curves.</p></div>
+
 ## Reagents
 
 Common stress/competence condition examples *(prepare fresh or dilute from frozen stocks)*:

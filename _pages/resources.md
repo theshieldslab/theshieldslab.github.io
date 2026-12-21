@@ -4,6 +4,9 @@ permalink: /resources/
 author_profile: true
 ---
 
+**Strain Notes & Verification**\
+[*S. mutans* UA159 Lab Strain Notes](/resources/ua159-strain-notes/) — Documented SNPs (`perR`/`furR` truncation), spontaneous deletions (`gtfBC`, `TnSmu1`/`TnSmu2`, `aroG–aroH`), and WGS verification recommendations
+
 **Online Resources**\
 [MicrobesOnline](http://www.microbesonline.org/) -  Genome browser with operon prediction, domain prediction,  homolog finder and much more
 

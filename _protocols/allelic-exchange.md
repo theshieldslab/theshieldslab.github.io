@@ -5,6 +5,8 @@ updated: 2026-12-20
 summary: "Create polar or in-frame gene deletions in Streptococcus mutans by replacing the target gene with an antibiotic resistance cassette."
 ---
 
+<div class="callout-important"><p><strong>Strain Caution:</strong> Lab stocks of <em>S. mutans</em> UA159 accumulate spontaneous SNPs and deletions (e.g., <code>perR</code>, <code>gtfBC</code>, <code>TnSmu1</code>/<code>TnSmu2</code>, <code>aroG</code>). Verify mutants by WGS and/or complementation — see <a href="/resources/ua159-strain-notes/">UA159 Lab Strain Notes</a>.</p></div>
+
 ## Primers
 
 ### Primer Design

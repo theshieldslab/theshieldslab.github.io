@@ -5,6 +5,8 @@ updated: 2026-12-20
 summary: "Best practices for short-term agar/broth culturing and long-term -80°C glycerol stock preparation."
 ---
 
+<div class="callout-important"><p><strong>Strain Caution:</strong> Repeated passaging of <em>S. mutans</em> UA159 selects for spontaneous variants (e.g., <code>perR</code> truncation, <code>gtfBC</code> recombination, mobile-element loss). Keep passages minimal — see <a href="/resources/ua159-strain-notes/">UA159 Lab Strain Notes</a>.</p></div>
+
 ## Procedure
 
 ### I. Short-Term Growth and Maintenance
