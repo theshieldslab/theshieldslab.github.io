@@ -2,10 +2,8 @@
 title: "Western Blot Protocol"
 category: "Blotting & Protein Assays"
 updated: 2026-12-20
-summary: "SDS-PAGE, Bio-Rad Trans-Blot Turbo PVDF transfer, antibody staining, and SuperSignal West Pico chemiluminescent detection."
+summary: "Standard protein gel electrophoresis, semi-dry transfer, antibody probing, and chemiluminescent imaging protocol."
 ---
-
-Standard protein gel electrophoresis, semi-dry transfer, antibody probing, and chemiluminescent imaging protocol.
 
 ## Reagents
 
