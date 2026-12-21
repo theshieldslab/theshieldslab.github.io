@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Separate S. mutans into secreted, cell wall, cytoplasmic, and membrane protein fractions via protoplasting, lysis, and ultracentrifugation."
 ---
 
-Fractionate *Streptococcus mutans* cultures into **secreted**, **cell wall**, **cytoplasmic**, and **membrane** protein fractions for Western blot, Native-PAGE, or activity assays.
-
 ## Reagents
 
 - **Buffer A:** `10 mM Tris-HCl (pH 6.8)`, `10 mM MgSO₄` *(add **25% sucrose or raffinose** to stabilize protoplasts when treating with mutanolysin)*
