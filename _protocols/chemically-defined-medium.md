@@ -2,7 +2,7 @@
 title: "Chemically Defined Medium (CDM) Broth and Agar Plates"
 category: "Media & Buffers"
 updated: 2026-12-20
-summary: "Complete stock recipes, catalog numbers, assembly order, and agar plate instructions for CDM — credited to the Kaspar Lab."
+summary: "Complete stock recipes, catalog numbers, assembly order, and agar plate instructions for CDM."
 ---
 
 Preparation protocol for **Chemically Defined Medium (CDM)** broth and agar plates for *Streptococcus mutans* and other oral streptococci.
