@@ -2,10 +2,8 @@
 title: "Making Stock Antibiotics"
 category: "Media & Buffers"
 updated: 2026-12-20
-summary: "Stock weights, solvents, stability notes, and working concentrations/dilutions for E. coli and S. mutans."
+summary: "Recipes for common antibiotic stock solutions and their standard working concentrations in *E. coli* and *S. mutans*."
 ---
-
-Recipes for common antibiotic stock solutions and their standard working concentrations in *E. coli* and *S. mutans*.
 
 ## Stock Solutions
 
