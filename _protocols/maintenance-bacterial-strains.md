@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Best practices for short-term agar/broth culturing and long-term -80°C glycerol stock preparation."
 ---
 
-Guidelines for short-term culturing (streak plates and broth subcultures) and long-term frozen storage of bacterial strains.
-
 ## Procedure
 
 ### I. Short-Term Growth and Maintenance
