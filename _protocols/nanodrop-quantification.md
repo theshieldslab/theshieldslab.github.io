@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Measure DNA or RNA concentration and check sample purity (A260/A280 and A260/A230 ratios) on a NanoDrop spectrophotometer."
 ---
 
-Quick bench guide for quantifying **double-stranded DNA (dsDNA)** or **RNA** and assessing sample purity using a **NanoDrop** microvolume spectrophotometer.
-
 ## Materials
 
 - **NanoDrop spectrophotometer** (e.g., NanoDrop One / 2000)
