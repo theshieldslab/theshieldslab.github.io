@@ -2,10 +2,8 @@
 title: "BCA Microplate Assay"
 category: "Blotting & Protein Assays"
 updated: 2026-12-20
-summary: "96-well microplate BCA protein quantification assay (0–1.5 mg/mL BSA standard curve, read at 562 nm)."
+summary: "Microplate BCA assay for determining protein concentration in bacterial lysates using a BSA standard curve (`0–1.5 mg/mL`)."
 ---
-
-Microplate BCA assay for determining protein concentration in bacterial lysates using a BSA standard curve (`0–1.5 mg/mL`).
 
 ## Procedure
 
