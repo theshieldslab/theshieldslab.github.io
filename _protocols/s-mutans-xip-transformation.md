@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Measure transformation efficiency in S. mutans using XIP-induced competence in chemically defined medium (CDM/FMC)."
 ---
 
-Quantify *Streptococcus mutans* transformation efficiency via XIP-induced natural competence in peptide-free defined medium.
-
 ## Reagents
 
 - **20 µM XIP:** Dilute **1:100** from a `2 mM` stock (see [Common Stock Solutions & Buffers](/protocols/stock-solutions-buffers/))
