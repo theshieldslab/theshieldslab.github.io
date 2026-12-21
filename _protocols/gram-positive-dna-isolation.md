@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Purify genomic DNA from Gram-positive bacteria using lysozyme/mutanolysin spheroplasting, bead beating, and the MasterPure™ Gram Positive DNA Purification Kit (MGP04100)."
 ---
 
-General protocol for isolating high-quality genomic DNA from Gram-positive bacteria (e.g., *Streptococcus* spp. and clinical isolates) using the [MasterPure™ Gram Positive DNA Purification Kit (MGP04100)](https://www.biosearchtech.com/nucleic-acid-sample-preparation/dna-and-rna-purification-kits-and-reagents/masterpure-gram-positive-dna-purification-kit/p/MGP04100) *(LGC Biosearch Technologies, formerly Epicentre / Lucigen)*.
-
 ## Reagents
 
 **Kit components (`MGP04100`)**
