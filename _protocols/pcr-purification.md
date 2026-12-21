@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Purify single- or double-stranded PCR products (100 bp to 10 kb) from primers, nucleotides, polymerases, and salts."
 ---
 
-This protocol is designed to purify single- or double-stranded DNA fragments from PCR. Fragments ranging from **100 bp to 10 kb** are purified from primers, nucleotides, polymerases, and salts using QIAquick spin columns in a microcentrifuge.
-
 ## Procedure
 
 1. Add **5 volumes of Buffer PB** to **1 volume of the PCR sample** and mix. For example, add **250 µl of Buffer PB** to **50 µl PCR sample**.
