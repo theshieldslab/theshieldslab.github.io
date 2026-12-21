@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Prepare protein lysates from Streptococcus spp. by bead beating in SDS lysis buffer (or Buffer W for affinity purification)."
 ---
 
-General bead-beating protocol for preparing bacterial cell lysates suitable for SDS-PAGE, Western blotting, protein quantification, or affinity chromatography.
-
 ## Reagents
 
 - **Lysis Buffer:** `60 mM Tris (pH 6.8)`, `0.1% SDS`
