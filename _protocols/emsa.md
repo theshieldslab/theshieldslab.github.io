@@ -2,10 +2,8 @@
 title: "EMSA (Electrophoretic Mobility Shift Assay)"
 category: "Blotting & Protein Assays"
 updated: 2026-12-20
-summary: "Non-denaturing PAGE gel shift assay with biotin-labeled DNA probes, semi-dry nylon transfer, UV cross-linking, and chemiluminescent detection."
+summary: "Electrophoretic mobility shift assay (EMSA) for detecting protein–DNA interactions using biotin-labeled probes and chemiluminescent detection (example parameters shown for **His-ComR** + *PcomS* with XIP, adapted from Fontaine et al., 2013)."
 ---
-
-Electrophoretic mobility shift assay (EMSA) for detecting protein–DNA interactions using biotin-labeled probes and chemiluminescent detection (example parameters shown for **His-ComR** + *PcomS* with XIP, adapted from Fontaine et al., 2013).
 
 ## Reagents
 
