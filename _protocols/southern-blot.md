@@ -2,10 +2,8 @@
 title: "Southern Blot Protocol"
 category: "Blotting & Protein Assays"
 updated: 2026-12-20
-summary: "Digest genomic DNA, transfer to a nylon membrane, hybridize with a labeled probe, and detect via chemiluminescence (AlkPhos Direct)."
+summary: "Southern blotting protocol for detecting specific DNA fragments (e.g., confirming single transposon insertions in *S. mutans*)."
 ---
-
-Southern blotting protocol for detecting specific DNA fragments (e.g., confirming single transposon insertions in *S. mutans*).
 
 ## Reagents
 
