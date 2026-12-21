@@ -11,16 +11,26 @@ Professor in the Department of Oral Biology at UF in July 2017 and moved to Arka
 
 ## Staff
 ---
-### Luana Dias - Postdoctoral Associate
-I am a Doctor of Dental Surgery (DDS), graduated in 2017, with an internship period at UCSD Health Sciences (San Diego, USA), and hold a Master’s and PhD in Oral Rehabilitation from São Paulo State University (UNESP-Araraquara), Brazil, granted through a cotutelle/dual-degree program with the College of Dentistry at the University of Saskatchewan, Canada (2020–2025). My research focuses on oral microbiology, molecular biology, and cell culture. I have received the IADR Colgate Award for Research in Microbiology and had the privilege of co-mentoring over 15 dental research students across Brazil and Canada. My expertise aims to strengthen translational and interdisciplinary research in oral health, bridging basic science discoveries into clinical applications.
+<div class="person-card">
+  <img class="person-photo" src="/images/luana_dias.jpg" alt="Luana Dias" style="object-position: 50% 25%;" loading="lazy">
+  <div class="person-info">
+    <h3>Luana Dias - Postdoctoral Associate</h3>
+    <p>I am a Doctor of Dental Surgery (DDS), graduated in 2017, with an internship period at UCSD Health Sciences (San Diego, USA), and hold a Master’s and PhD in Oral Rehabilitation from São Paulo State University (UNESP-Araraquara), Brazil, granted through a cotutelle/dual-degree program with the College of Dentistry at the University of Saskatchewan, Canada (2020–2025). My research focuses on oral microbiology, molecular biology, and cell culture. I have received the IADR Colgate Award for Research in Microbiology and had the privilege of co-mentoring over 15 dental research students across Brazil and Canada. My expertise aims to strengthen translational and interdisciplinary research in oral health, bridging basic science discoveries into clinical applications.</p>
+  </div>
+</div>
 
 ### Kipa Tamrakar - Biological Scientist
 I am a Biological Scientist in Dr. Robert Shields’ lab at the University of Florida. I earned my MS degree in Molecular Biosciences at Arkansas State University, where I studied microbial interaction in soybean plant.  My current work focuses on construction of a comprehensive mutant library of Streptococcus mutans to characterize essential genes involved in protein post-translational modification. Broadly, I am interested in how genetic mechanisms influence microbial behavior in the host. Outside the lab, I enjoy cooking and travelling. 
 
 ## Graduate Students
 ---
-### Indumini Balasuriya - PhD Biomedical Sciences
-I completed my B.S. in Microbiology and Biotechnology from Edinburgh Napier University, UK, studying at its affiliated institute in Sri Lanka, the Spectrum Institute of Science and Technology. I conducted a research project exploring the immunomodulatory properties of Cucumis melo fruit extract, more of a biotechnological research topic and later gained hands-on experience in a CAP-accredited clinical laboratory, Lanka Hospital Diagnostics, working in the microbiology department. Currently, I’m pursuing my PhD in Immunology and Microbiology in Dr. Shields’ lab at the Department of Oral Biology, UF. My research focuses on understanding the regulatory mechanisms that control the excision and transfer of TnSmu1, an integrative and conjugative element (ICE) found in *Streptococcus mutans*.
+<div class="person-card">
+  <img class="person-photo" src="/images/indumini_balasuriya.jpg" alt="Indumini Balasuriya" style="object-position: 45% 45%;" loading="lazy">
+  <div class="person-info">
+    <h3>Indumini Balasuriya - PhD Biomedical Sciences</h3>
+    <p>I completed my B.S. in Microbiology and Biotechnology from Edinburgh Napier University, UK, studying at its affiliated institute in Sri Lanka, the Spectrum Institute of Science and Technology. I conducted a research project exploring the immunomodulatory properties of Cucumis melo fruit extract, more of a biotechnological research topic and later gained hands-on experience in a CAP-accredited clinical laboratory, Lanka Hospital Diagnostics, working in the microbiology department. Currently, I’m pursuing my PhD in Immunology and Microbiology in Dr. Shields’ lab at the Department of Oral Biology, UF. My research focuses on understanding the regulatory mechanisms that control the excision and transfer of TnSmu1, an integrative and conjugative element (ICE) found in <em>Streptococcus mutans</em>.</p>
+  </div>
+</div>
 
 <div class="person-card">
   <img class="person-photo" src="/images/bikash_dwivedi.jpg" alt="Bikash Kumar Dwivedi" loading="lazy">
