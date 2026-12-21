@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Create polar or in-frame gene deletions in Streptococcus mutans by replacing the target gene with an antibiotic resistance cassette."
 ---
 
-This protocol describes a method to generate either polar or in-frame (non-polar) gene mutations by deleting the gene of interest and replacing it with an antibiotic resistance cassette (e.g., *aad9* [Spʳ], *aphA3* [Kmʳ], or *ermC* [Emʳ]).
-
 ## Primers
 
 ### Primer Design
