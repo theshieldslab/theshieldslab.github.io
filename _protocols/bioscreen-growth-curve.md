@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Automated OD600 growth curve assays in the Bioscreen C (with stress condition stock dilutions and aerobic/anaerobic setup)."
 ---
 
-High-throughput bacterial growth curve protocol for *Streptococcus mutans* (and other strains) using a Bioscreen plate reader.
-
 ## Reagents
 
 Common stress/competence condition examples *(prepare fresh or dilute from frozen stocks)*:
