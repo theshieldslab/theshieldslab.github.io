@@ -2,10 +2,9 @@
 title: "Agarose Gel Electrophoresis (TAE & SYBR Safe)"
 category: "DNA & Molecular Biology"
 updated: 2026-12-20
-summary: "Cast, load, run, and image standard DNA agarose gels using 1× TAE buffer and SYBR Safe DNA Gel Stain."
+summary: "Standard protocol for separating and visualizing double-stranded DNA fragments (PCR products, restriction digests, plasmids, and genomic DNA) using **1× TAE buffer** and **SYBR Safe DNA Gel Stain**.
+"
 ---
-
-Standard protocol for separating and visualizing double-stranded DNA fragments (PCR products, restriction digests, plasmids, and genomic DNA) using **1× TAE buffer** and **SYBR Safe DNA Gel Stain**.
 
 ## Reagents
 
@@ -20,8 +19,7 @@ Standard protocol for separating and visualizing double-stranded DNA fragments (
 
 | Agarose (%) | Optimal DNA Size Range | Typical Use |
 |---:|---|---|
-| **0.7–0.8%** | `1–20 kb` | Genomic DNA, large plasmids, arbitrary PCR checks |
-| **1.0%** | `0.5–10 kb` | Routine PCR products, colony PCR, digests |
+| **0.8%** | `1–20 kb` | Genomic DNA, large plasmids, PCR checks |
 | **1.5–2.0%** | `100 bp – 2 kb` | Small PCR amplicons, `120 bp` Tn-seq bands |
 
 ## Procedure
