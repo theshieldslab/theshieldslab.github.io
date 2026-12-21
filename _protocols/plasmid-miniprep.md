@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Purification of up to 20 µg of high-copy plasmid DNA from 1–5 ml overnight cultures of E. coli in LB medium."
 ---
 
-This protocol is designed for purification of up to 20 µg of high-copy plasmid DNA from 1–5 ml overnight cultures of *E. coli* in LB (Luria-Bertani) medium.
-
 ## Procedure
 
 1. Resuspend pelleted bacterial cells in **250 µl Buffer P1** and transfer to a microcentrifuge tube. Ensure that RNase A has been added to Buffer P1. No cell clumps should be visible after resuspension of the pellet.
