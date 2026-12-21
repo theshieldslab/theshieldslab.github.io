@@ -35,7 +35,7 @@ summary: "Simplified phenol/bead-beating + RNeasy column protocol for total RNA 
 
 14. Elute RNA with **35 µL of TE buffer**.
 
-15. Assess RNA concentration by spectrophotometry.
+15. Assess RNA concentration by spectrophotometry *(see [NanoDrop](/protocols/nanodrop-quantification/) or [Qubit RNA BR Assay](/protocols/qubit-rna-br-assay/) for accurate quantification)*.
 
 16. Store RNA in the **-80°C freezer**.
 

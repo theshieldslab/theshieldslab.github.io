@@ -7,16 +7,17 @@ title: Protocols
 <div class="wiki-wrap protocol-index">
   <header class="protocol-index__header">
     <h1>Protocols</h1>
-    <p>Lab protocols from The Shields Lab — built for use at the bench and shared with the microbiology community.</p>
+    <p>Lab protocols from The Shields Lab — built for use at the bench and shared with the microbiology community. <span class="protocol-index__count">{{ site.protocols.size }} protocols</span></p>
   </header>
 
   <div class="protocol-controls">
     <input type="search" id="protocol-search" class="protocol-search" placeholder="Search protocols (e.g., plasmid, miniprep, DNA)..." aria-label="Search protocols">
     <div class="protocol-filters" id="protocol-filters">
-      <button type="button" class="protocol-filter-btn is-active" data-category="all">All</button>
-      {% assign categories = site.protocols | map: "category" | compact | uniq | sort %}
-      {% for cat in categories %}
-        <button type="button" class="protocol-filter-btn" data-category="{{ cat | downcase | escape }}">{{ cat }}</button>
+      <button type="button" class="protocol-filter-btn is-active" data-category="all">All ({{ site.protocols.size }})</button>
+      {% assign grouped_pills = site.protocols | group_by: "category" | sort: "name" %}
+      {% for gp in grouped_pills %}
+        {% assign gp_name = gp.name | default: "General" %}
+        <button type="button" class="protocol-filter-btn" data-category="{{ gp_name | downcase | escape }}">{{ gp_name }} ({{ gp.items.size }})</button>
       {% endfor %}
     </div>
   </div>

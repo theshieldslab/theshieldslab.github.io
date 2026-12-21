@@ -54,6 +54,8 @@ summary: "Design 20-nt sgRNAs, clone into pPM_sgRNA via Q5 site-directed mutagen
 
 ### III. *S. mutans* sgRNA Transformation
 
+*(Follows the same competence setup as the [S. mutans CSP Transformation Assay](/protocols/s-mutans-csp-transformation/).)*
+
 1. Grow an overnight culture of *S. mutans* `Δcas9 Pxyl-dcas9` in **1 mL BHI-spec** (`1 mg/mL`) at **37°C, 5% CO₂**.
 2. Inoculate fresh pre-warmed BHI at **1:50** *(prepare enough volume, e.g., `1–5 mL`, to measure `OD600`)* and grow under the same conditions.
 3. Once **`OD600 = 0.1`**, aliquot **`200 µL`** into a pre-warmed tube and add **`200 nM` CSP** (`1:100` of `20 µM` stock — `2 µL` in `200 µL`).

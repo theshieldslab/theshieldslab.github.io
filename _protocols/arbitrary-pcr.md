@@ -82,7 +82,7 @@ Isolate chromosomal DNA, or add a colony directly to PCR as a template.
 | Final extension | 72°C | 4 min | 1× |
 
 4. Clean up product from PCR #2 using the [PCR Purification (QIAquick Kit)](/protocols/pcr-purification/) protocol.
-5. Run **5–10 µL** of both PCRs on a **0.8% agarose gel**.
+5. Run **5–10 µL** of both PCRs on a **0.8% agarose gel** *(see [Agarose Gel Electrophoresis](/protocols/agarose-gel-electrophoresis/))*.
 6. Send for sequencing using the **`TSP2`** primer.
 
 ## References

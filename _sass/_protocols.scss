@@ -44,6 +44,49 @@
   }
 }
 
+.protocol-index__count {
+  display: inline-block;
+  margin-left: 0.35em;
+  font-size: 0.85em;
+  color: #8ea3af;
+}
+
+/* Jump-to navigation bar on long protocols */
+.protocol-toc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em 0.55em;
+  margin: 0 0 1.4em;
+  padding: 0.65em 0.85em;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid $border-color;
+  border-radius: 6px;
+  font-size: 0.82em;
+
+  &__label {
+    font-weight: 700;
+    color: #9bb0bc;
+    margin-right: 0.2em;
+  }
+
+  a {
+    color: #6cb4ff;
+    text-decoration: none;
+    padding: 0.15em 0.45em;
+    border-radius: 4px;
+
+    &:hover {
+      color: #f6a04d;
+      background: rgba(94, 168, 255, 0.1);
+    }
+  }
+}
+
+.protocol-print-footer {
+  display: none;
+}
+
 .protocol-controls {
   margin-bottom: 2em;
 }
@@ -363,6 +406,15 @@
 }
 
 /* Mobile tweaks */
+@media (max-width: 768px) {
+  .protocol-body table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
 @media (max-width: 600px) {
   .wiki-wrap {
     margin: 1.25em auto 2em;
@@ -458,5 +510,14 @@
     background: transparent !important;
     border: 0 !important;
     color: #111 !important;
+  }
+
+  .protocol-print-footer {
+    display: block !important;
+    margin-top: 16pt;
+    padding-top: 6pt;
+    border-top: 0.75pt solid #ccc;
+    font-size: 8.5pt;
+    color: #555 !important;
   }
 }

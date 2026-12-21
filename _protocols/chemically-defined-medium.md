@@ -9,7 +9,17 @@ Preparation protocol for **Chemically Defined Medium (CDM)** broth and agar plat
 
 <div class="callout-note"><p><strong>Credit:</strong> This protocol was developed and shared by <strong>Dr. Justin Kaspar</strong> and the <a href="https://u.osu.edu/kasparlab/" target="_blank" rel="noopener">Kaspar Lab</a> (The Ohio State University), adapted from Chang et al. (2011) and Terleckyj et al. (1975).</p></div>
 
+<nav class="protocol-toc no-print" aria-label="On this page">
+  <span class="protocol-toc__label">Jump to:</span>
+  <a href="#catalog">Catalog #s</a>
+  <a href="#stocks">Stock Reagents</a>
+  <a href="#cdm-broth">I. CDM Broth</a>
+  <a href="#cdm-agar">II. CDM Agar Plates</a>
+  <a href="#references">References</a>
+</nav>
+
 ## Component Names and Catalog Numbers
+{: #catalog }
 
 All reagents listed below are from **Sigma-Aldrich**:
 
@@ -56,6 +66,7 @@ All reagents listed below are from **Sigma-Aldrich**:
 | Vitamin B12 | 68-19-9 | V6629 |
 
 ## Stock Reagents
+{: #stocks }
 
 ### Room-Temperature Stocks *(sterile after autoclaving)*
 
@@ -110,6 +121,7 @@ For each stock below: mix on a stir plate for **10–15 min** (note which stocks
 ## Procedure
 
 ### I. Preparing CDM Broth (`1 L`)
+{: #cdm-broth }
 
 1. Thaw the `-20°C` stocks (`1000× Iron`, `500× Cysteine HCl`, `1000× Vitamins`, `100× Bases`, `50× Amino Acids`) in a **37°C water bath**.
 2. Add **`0.8 L` deionized/Milli-Q water** to a 1 L glass beaker on a stir plate.
@@ -139,6 +151,7 @@ For each stock below: mix on a stir plate for **10–15 min** (note which stocks
 8. Store at room temperature for immediate use, or at **`4°C` protected from light** for long-term storage.
 
 ### II. Preparing CDM Agar Plates (`1 L`, ~40 plates)
+{: #cdm-agar }
 
 1. Prepare **`0.5 L` of 2× strength CDM**: follow Part I using the same stock and carbohydrate amounts, starting with **`~300 mL` deionized/Milli-Q water** *(the 11 stocks total `148 mL`)*, check pH (`6.8–7.0`), and adjust final volume to **`0.5 L`**.
 2. Filter-sterilize the **2× CDM** (`0.22 µm` PES) and set aside.
@@ -154,6 +167,7 @@ For each stock below: mix on a stir plate for **10–15 min** (note which stocks
 <div class="callout-important"><p><strong>Note:</strong> CDM agar plates are less stable than rich media plates — plan to use them promptly.</p></div>
 
 ## References
+{: #references }
 
 1. **Chang JC, LaSarre B, Jimenez JC, Aggarwal C, Federle MJ.** 2011. Two Group A Streptococcal Peptide Pheromones Act through Opposing Rgg Regulators to Control Biofilm Development. *PLoS Pathog* **7**:e1002190.
 2. **Terleckyj B, Shockman GD.** 1975. Amino acid requirements of *Streptococcus mutans* and other oral streptococci. *Infect Immun* **11**:656–664.

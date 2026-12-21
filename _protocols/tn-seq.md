@@ -9,9 +9,20 @@ There are several stages to this protocol: purifying the mariner transposase **M
 
 Adapted slightly for *S. mutans* from van Opijnen and Camilli (2010) and van Opijnen et al. (2009).
 
+<nav class="protocol-toc no-print" aria-label="On this page">
+  <span class="protocol-toc__label">Jump to:</span>
+  <a href="#marc9">I. MarC9</a>
+  <a href="#transposition">II. Transposition</a>
+  <a href="#transformation">III. Transformation</a>
+  <a href="#selection">IV. Selection</a>
+  <a href="#sequencing">V. Sequencing</a>
+  <a href="#references">References</a>
+</nav>
+
 ## Procedure
 
 ### I. Purification of Mariner Transposase (MBP-MarC9)
+{: #marc9 }
 
 Purification of Himar1 Mariner MarC9–maltose binding protein (MBP) essentially as described by Lampe et al. (1996, 1999).
 
@@ -49,6 +60,7 @@ Purification of Himar1 Mariner MarC9–maltose binding protein (MBP) essentially
 <div class="callout-important"><p><strong>Important:</strong> Keep MarC9 in small single-use aliquots — thawing more than once lowers transposition efficiency.</p></div>
 
 ### II. *In vitro* Transposition Mutagenesis
+{: #transposition }
 
 Introduces the mini-transposon *magellan6* into linear bacterial genomic DNA fragments.
 
@@ -94,6 +106,7 @@ Introduces the mini-transposon *magellan6* into linear bacterial genomic DNA fra
 <div class="callout-note"><p><strong>Note:</strong> Ligation products can be stored up to 1 month at -80°C, though transformation into <em>S. mutans</em> is typically performed the following day.</p></div>
 
 ### III. Transformation of *S. mutans* with *magellan6* Library
+{: #transformation }
 
 **Materials**
 - *S. mutans* strain (e.g., UA159)
@@ -125,6 +138,7 @@ Introduces the mini-transposon *magellan6* into linear bacterial genomic DNA fra
 12. Aliquot into twenty **250 µL** screw-cap tubes; store up to **1 year at -80°C**.
 
 ### IV. Library Selection (Promoter-*lacZ*)
+{: #selection }
 
 Optional blue-white colony screening for promoter defects.
 
@@ -138,6 +152,7 @@ Optional blue-white colony screening for promoter defects.
 5. Make glycerol stocks (**500 µL culture + 500 µL 50% glycerol**) and store at **-80°C**.
 
 ### V. Transposon Sequencing
+{: #sequencing }
 
 #### Primers & Adapters (Table 1)
 
@@ -218,12 +233,13 @@ Optional blue-white colony screening for promoter defects.
 | Amplification | 95°C / 55°C / 72°C | 10 s / 25 s / 5 s | 15–20× |
 | Final extension | 72°C | 10 min | 1× |
 
-7. Run all PCR products on a **1.8% agarose gel** with SYBR Safe stain and a **50-bp DNA ladder**.
+7. Run all PCR products on a **1.8% agarose gel** with SYBR Safe stain and a **50-bp DNA ladder** *(see [Agarose Gel Electrophoresis](/protocols/agarose-gel-electrophoresis/))*.
 8. Excise the **120-bp band** under low UV light, avoiding primer and primer-dimer bands.
 9. Purify using [QIAquick Gel Extraction](/protocols/gel-extraction/) and elute in **50 µL distilled water**.
-10. Quantify DNA yield on a Nanodrop (or assess yield/quality on an Agilent Bioanalyzer — expect **~3 ng/µL** with a distinct **120-bp** peak). Samples can be stored up to **1 year at -20°C**.
+10. Quantify DNA yield on a [NanoDrop](/protocols/nanodrop-quantification/) (or assess yield/quality on an Agilent Bioanalyzer — expect **~3 ng/µL** with a distinct **120-bp** peak). Samples can be stored up to **1 year at -20°C**.
 
 ## References
+{: #references }
 
 - **Lampe DJ, Akerley BJ, Rubin EJ, Mekalanos JJ, Robertson HM.** 1999. Hyperactive transposase mutants of the Himar1 mariner transposon. *Proc Natl Acad Sci USA* **96**:11428–11433. doi:10.1073/pnas.96.20.11428
 - **Lampe DJ, Churchill ME, Robertson HM.** 1996. A purified mariner transposase is sufficient to mediate transposition *in vitro*. *EMBO J* **15**:5470–5479.

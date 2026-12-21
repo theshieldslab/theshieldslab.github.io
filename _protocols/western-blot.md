@@ -7,6 +7,8 @@ summary: "Standard protein gel electrophoresis, semi-dry transfer, antibody prob
 
 ## Reagents
 
+- **Protein lysates:** prepare using [Bacterial Cell Lysate Preparation](/protocols/cell-lysate-preparation/) or [Small-Scale Cell Fractionation](/protocols/s-mutans-cell-fractionation/)
+
 - **SDS-PAGE Running Buffer (Tris-Glycine):** Dilute 10× stock (`150 g/L glycine`, `30.3 g/L Tris base`, `10 g/L SDS`) to 1×.
 - **TBS (10× stock):** `87.5 g NaCl`, `65 g Tris base` in `1 L` water, adjust to **pH 8.0**, filter-sterilize.
 - **TBS-T:** **0.1% Tween-20** (`1 mL` in `1000 mL` 1× TBS).

@@ -7,7 +7,15 @@ summary: "Stock solutions (1–25), scaling recipes (50 mL to 1 L), and alternat
 
 Complete formulation for **FMC chemically defined medium**, including stock solutions, scaling table (`50 mL` to `1 L`), and alternative carbohydrate stocks.
 
+<nav class="protocol-toc no-print" aria-label="On this page">
+  <span class="protocol-toc__label">Jump to:</span>
+  <a href="#stocks">Part 1: Stock Solutions</a>
+  <a href="#recipe">Part 2: Preparing FMC</a>
+  <a href="#carbohydrates">Part 3: Alternative Sugars</a>
+</nav>
+
 ## Part 1 — Stock Solutions (1–25)
+{: #stocks }
 
 *Notes: Dissolve reagents in deionized/Milli-Q water to the desired stock volume and filter-sterilize where appropriate. Store light-sensitive stocks (e.g., riboflavin) wrapped in foil.*
 
@@ -59,6 +67,7 @@ Complete formulation for **FMC chemically defined medium**, including stock solu
 <div class="callout-note"><p><strong>Note:</strong> The spreadsheet's original stock column labeled Solutions 15–20 as <code>mg/mL</code>; the actual concentrations based on the weighed masses are <strong><code>µg/mL</code></strong> (corrected above).</p></div>
 
 ## Part 2 — Preparing FMC Medium
+{: #recipe }
 
 *All values are in **mL**, except rows 26–28 which are in **grams**.*
 
@@ -102,6 +111,7 @@ Complete formulation for **FMC chemically defined medium**, including stock solu
 **\*** *If using FMC for **(p)ppGpp assays**, add only **20%** of Solution 1 (`KH₂PO₄`/`K₂HPO₄`).*
 
 ## Part 3 — Alternative Carbohydrates (`25 mM` in `50 mL`)
+{: #carbohydrates }
 
 To substitute glucose with another sugar at **`25 mM` final concentration** in **`50 mL` FMC**:
 
