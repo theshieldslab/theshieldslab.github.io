@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Clone genes into pUT18C/pKT25, co-transform E. coli BTH101, and screen for protein–protein interactions on M9-gluc X-gal plates."
 ---
 
-There are several stages to this protocol: cloning genes of interest into the two adenylate cyclase plasmids (**pUT18C** and **pKT25**), preparation of competent *E. coli* BTH101, and screening for β-galactosidase activity after co-transformation in *E. coli* BTH101. All core steps follow the protocol provided by Euromedex.
-
 ## Reagents
 
 - **LB-X-gal agar:** 10 g/L Tryptone, 5 g/L Yeast Extract, 5 g/L NaCl, 1.5% agar — autoclave, cool to 50°C, and add amp, km (if needed), and **40 µg/mL X-gal**.
