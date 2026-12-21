@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Prepare large-batch electrocompetent E. coli cells (100× concentrated in 10% glycerol) and transform by electroporation."
 ---
 
-Two-part protocol for preparing electrocompetent *E. coli* cells in a large batch and transforming them via electroporation.
-
 ## Reagents
 
 - **LB Broth:** 10 g/L Tryptone, 5 g/L Yeast Extract, 5 g/L NaCl
