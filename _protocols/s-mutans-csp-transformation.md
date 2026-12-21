@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Measure transformation efficiency in S. mutans using CSP-induced natural competence in rich BHI medium."
 ---
 
-Quantify *Streptococcus mutans* transformation efficiency via CSP-induced natural competence in BHI medium.
-
 ## Reagents
 
 - **20 µM CSP** (18-mer: `SGSLSTFFRLFNRSFTQA`): Dilute **1:100** from a `2 mM` stock
