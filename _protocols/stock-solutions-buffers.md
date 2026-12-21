@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Standard recipes for sugar stocks, common lab chemicals, XIP peptide stock, enterokinase buffers, and Ni-NTA NPI buffer."
 ---
 
-Reference recipes for frequently used carbohydrate stocks, chemical solutions, peptide stocks, and buffers.
-
 ## Carbohydrate Solutions
 
 | Solution | MW (g/mol) | Recipe | Sterilization & Storage |
