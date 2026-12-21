@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "Design 20-nt sgRNAs, clone into pPM_sgRNA via Q5 site-directed mutagenesis (5 µL reactions), and transform into S. mutans CRISPRi host strains."
 ---
 
-Workflow for designing 20-nt single-guide RNAs (sgRNAs), cloning them into **`pPM_sgRNA`** using Q5 site-directed mutagenesis, verifying clones by Sanger sequencing, and transforming into *Streptococcus mutans* for CRISPR interference (CRISPRi).
-
 ## Reagents & Strains
 
 - **Q5 Site-Directed Mutagenesis Kit** (NEB, `#Q0554S`)
