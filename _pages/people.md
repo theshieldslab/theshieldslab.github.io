@@ -19,9 +19,6 @@ Professor in the Department of Oral Biology at UF in July 2017 and moved to Arka
   </div>
 </div>
 
-### Kipa Tamrakar - Biological Scientist
-I am a Biological Scientist in Dr. Robert Shields’ lab at the University of Florida. I earned my MS degree in Molecular Biosciences at Arkansas State University, where I studied microbial interaction in soybean plant.  My current work focuses on construction of a comprehensive mutant library of Streptococcus mutans to characterize essential genes involved in protein post-translational modification. Broadly, I am interested in how genetic mechanisms influence microbial behavior in the host. Outside the lab, I enjoy cooking and travelling. 
-
 ## Graduate Students
 ---
 <div class="person-card">
@@ -40,9 +37,8 @@ I am a Biological Scientist in Dr. Robert Shields’ lab at the University of Fl
   </div>
 </div>
 
-### Karen Solano - M.S. Biology<br />
-I graduated with a Bachelor's in Biotechnology from the A-State campus in Queretaro, Mexico, in 2023. In spring 2023, I joined the Shields Lab as an undergraduate student while participating in an exchange program.
-In the spring of 2024, I started my Master's in Biology with research focused on the construction and sequencing of an arrayed Tn library as a resource for the *S. mutans* community. After graduating in December 2025, I plan to pursue a Ph.D. in microbiology.<br />
+### Kipa Tamrakar - PhD Biomedical Sciences
+I am a graduate student in Dr. Robert Shields’ lab at the University of Florida. I earned my MS degree in Molecular Biosciences at Arkansas State University, where I studied microbial interaction in soybean plant.  My current work focuses on construction of a comprehensive mutant library of Streptococcus mutans to characterize essential genes involved in protein post-translational modification. Broadly, I am interested in how genetic mechanisms influence microbial behavior in the host. Outside the lab, I enjoy cooking and travelling. 
 
 ## Undergraduate Students
 ---
