@@ -5,8 +5,6 @@ updated: 2026-12-20
 summary: "96-well broth microdilution assay for determining Minimum Inhibitory Concentrations (MIC) across 2-fold serial dilutions (32–0.25 µg/mL)."
 ---
 
-96-well broth microdilution protocol for determining the **Minimum Inhibitory Concentration (MIC)** of antimicrobial compounds against *Streptococcus mutans* (e.g., **UA159** and clinical isolates) or other bacteria.
-
 ## Reagents
 
 - **Brain Heart Infusion (BHI) broth** and **BHI agar**
