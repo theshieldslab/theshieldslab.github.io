@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 ## Strain Notes & Verification
-- [*S. mutans* UA159 Lab Strain Notes](/resources/ua159-strain-notes/) - Documented SNPs (`perR`/`furR` truncation), spontaneous deletions (`gtfBC`, `TnSmu1`/`TnSmu2`, `aroG-aroH`), and WGS verification recommendations
+- [*S. mutans* UA159 Lab Strain Notes](/resources/ua159-strain-notes/) - Documented SNPs (*perR*/*furR* truncation), spontaneous deletions (*gtfBC*, TnSmu1/TnSmu2, *aroG*–*aroH*), and WGS verification recommendations
 
 ## Strains, Libraries & Protocols
 - [Addgene Plasmids](https://www.addgene.org/Robert_Shields/) - Lab plasmids deposited for distribution
@@ -33,7 +33,7 @@ author_profile: true
 - [Essential gene profiling / putative RocS homolog sequencing (Dover et al., 2026)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1493120) - BioProject `PRJNA1493120`
 - [Arrayed transposon library CP-CSeq & WGS (Solano Morales et al., 2026)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1466847) - BioProject `PRJNA1466847`
 - [CRISPRi RNA-seq dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141863) - GEO `GSE141863`
-- [mreCD RNA-seq dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165679) - GEO `GSE165679`
+- [*mreCD* RNA-seq dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165679) - GEO `GSE165679`
 - [CRISPRi sgRNA-*immR* RNA-seq dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202804) - GEO `GSE202804`
 
 ## Code & Analysis Repositories
