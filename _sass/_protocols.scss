@@ -350,11 +350,37 @@
     }
 
     code {
-      border-color: rgba(255, 255, 255, 0.2);
-      background: rgba(0, 0, 0, 0.25);
-      color: #dce9f5;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+      padding: 0;
+      border-radius: 0;
+      font-family: inherit;
+      font-size: 0.96em;
+      color: #e6eef4;
       word-break: break-word;
     }
+  }
+}
+
+/* Remove boxed/bordered styling from inline code across protocols, UA159 strain notes, and resources */
+.protocol-body :not(pre) > code,
+.protocol-doc :not(pre) > code,
+.archive :not(pre) > code,
+.page__content :not(pre) > code {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: 0.96em;
+  color: #e6eef4;
+  word-break: break-word;
+
+  &::before,
+  &::after {
+    content: none;
   }
 }
 
