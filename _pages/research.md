@@ -9,7 +9,7 @@ author_profile: true
 
 Poor oral hygiene combined with frequent ingestion of simple sugars creates an environment in which changes in the oral microbiome (dental plaque) can cause dental caries (tooth decay). If tooth decay is left untreated it causes the breakdown of teeth, with symptoms that include pain, difficulty eating, and tooth loss. While education, water fluoridation, and improvements to oral hygiene products have helped to decrease caries incidence and severity, the prevalence of the disease remains remarkably high: ~90% of adults and ~60% of adolescents in the US have experienced caries in their adult teeth. In addition, approximately 40% of children have had dental caries in their teeth. Surgical restoration remains a primary way to treat caries, with significant costs associated with dental treatment. Moreover, caries is predicted to remain a significant global health problem as developing countries increase consumption of cariogenic sugars and life expectancies increase.
 
-Below is a simple diagram explaining the process of caries, which is predominantly caused by shifts in the abundance of certain oral bacteria. These shifts are caused by changes in the environment—eating and drinking excess sugar without good oral hygiene.
+Below is a simple diagram explaining the process of caries, which is predominantly caused by shifts in the abundance of certain oral bacteria. These shifts are caused by changes in the environment, eating and drinking excess sugar without good oral hygiene.
 
 <img src='/images/Caries.png' srcset='/images/Caries-sm.png 640w, /images/Caries.png 1600w' sizes='(max-width: 600px) 100vw, 80vw' width="80%" alt="Diagram illustrating how frequent sugar intake and poor oral hygiene shift the oral microbiome toward dental caries">
 
@@ -21,7 +21,7 @@ The long-term goal of the lab is to understand how [*Streptococcus mutans*](http
 
 ## Current Research Areas
 
-- **Functional Genomics & Essential Gene Biology:** Building and screening genome-wide resources—including our arrayed CRISPRi and sequence-defined transposon libraries—to map biofilm determinants, stress responses, and uncharacterized essential genes in *S. mutans*.
+- **Functional Genomics & Essential Gene Biology:** Building and screening genome-wide resources, including our arrayed CRISPRi and sequence-defined transposon libraries, to map biofilm determinants, stress responses, and uncharacterized essential genes in *S. mutans*.
 - **Mobile Genetic Elements & Horizontal Gene Transfer:** Investigating how integrative and conjugative elements (such as TnSmu1) excise, transfer, and shape genomic diversity across *S. mutans* and commensal oral streptococci.
 - **Cell Division, Envelope Biogenesis & Regulation:** Dissecting how proteins like GpsB, MreCD, and serine/threonine phosphorylation networks coordinate cell morphology, fitness, and interspecies competition.
 - **Dental Biofilms, Antimicrobial Tolerance & Drug Discovery:** Profiling antimicrobial tolerance and resistome diversity in pediatric dental biofilms, and collaborating with chemists and plant biologists to discover and characterize novel antibacterial compounds.
