@@ -38,8 +38,6 @@ Each plate holds **one antimicrobial** and **two patients**. Final volume per we
 | CHX | `10 mg/mL` | `307 µL` | `1,193 µL` | `1,500 µL` |
 | Vancomycin | `15 mg/mL` | `205 µL` | `1,295 µL` | `1,500 µL` |
 
-<div class="callout-important"><p><strong>Volume correction:</strong> For Vancomycin (<code>15 mg/mL</code> stock) to yield <code>1.5 mL</code> of <code>2,048 µg/mL</code>, use <strong><code>205 µL</code> stock + <code>1,295 µL</code> sBHI</strong> (not <code>795 µL</code> sBHI, which only sums to <code>1.0 mL</code> and gives <code>3,075 µg/mL</code>).</p></div>
-
 ## 4. Controls and Plate Layout
 
 Include three technical replicates per patient (`36 wells` per patient, `2 patients` per plate):
