@@ -9,15 +9,27 @@ author_profile: true
 <script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
 ### 2026
 ---
-[Genomic instability and biofilm determinants in Streptococcus mutans: insights from a sequence-defined arrayed transposon library](https://www.biorxiv.org/content/biorxiv/early/2026/03/26/2026.03.25.714184.full.pdf)\
-Ana Karen Solano Morales, Cazano E, Pirani C, Jones G, Goode A, Walker AR, Sperduto A, Dwivedi B, Bantha P, Peter SD, McLellan LK, Alam MA, & Shields RC\
+[Patient-specific antimicrobial tolerance and resistome diversity in pediatric dental biofilms](https://doi.org/10.64898/2026.11.30.770414)\
+Dias LM, Gonzalez KE, Patel A, Wallet SM, McLellan LK, & Shields RC\
 [bioRxiv](https://www.biorxiv.org/)
+
+[Identification of a putative RocS homologue through phenotypic profiling of uncharacterized essential genes in *Streptococcus mutans*](https://doi.org/10.1099/mic.0.001815)\
+Dover CE, Tamrakar K, Dwivedi B, Roberts ER, Chudal S, King S, Chavez ES, de Crécy-Lagard V, & Shields RC\
+[Microbiology](https://www.microbiologyresearch.org/content/journal/micro)
+
+[Alternative management strategy influences litter microbiome dynamics in a commercial broiler rearing system](https://doi.org/10.64898/2026.07.01.735883)\
+Hale B, Priddle C, Gajurel G, Tamrakar K, Coles M, Dias LM, Rubinelli PM, Olson EG, Arnold C, Graham D, Shields RC, & Ricke SC\
+[bioRxiv](https://www.biorxiv.org/)
+
+[Genomic instability and biofilm determinants in *Streptococcus mutans*: insights from a sequence-defined arrayed transposon library](https://journals.asm.org/doi/10.1128/jb.00174-26)\
+Solano Morales AK, Cazano E, Pirani C, Jones G, Goode A, Walker AR, Sperduto A, Dwivedi B, Bantha P, Peter SD, McLellan LK, Alam MA, & Shields RC\
+[Journal of Bacteriology](https://journals.asm.org/journal/jb)
 
 [Late-stage diversification of the rifamycin core via click chemistry to target deadly pathogens](https://www.mdpi.com/1420-3049/31/5/847)\
 Beeser L, Armstrong D, Fullerton MS, Beasley I, Treadway W, Nikkel C, Glenn B, Mills C, Ho ML, Budhathoki S, Parchman J, Holdiness R, Smith J, Hodge Z, Dragan AL, Alam MA, Shields RC, Voth DE, & Nawarathne IN\
 [Molecules](https://www.mdpi.com/journal/molecules)
 
-[Design, synthesis, and development of 4-[2-[3,5-Bis(trifluoromethyl)anilino]thiazolo-4-yl]phenol to clear MRSA infection](https://chemrxiv.org/engage/chemrxiv/article-details/69607a0bff1c4bced42b7664)\
+[Design, synthesis, and development of 4-[2-[3,5-Bis(trifluoromethyl)anilino]thiazolo-4-yl]phenol as a dual inhibitor of fatty acid biosynthesis (FASII) to clear MRSA infection](https://chemrxiv.org/engage/chemrxiv/article-details/69607a0bff1c4bced42b7664)\
 Budhathoki S, Roberts J, Roy S, Koizumi H, Gajurel G, Medina-Bolivar F, Merten J, Rougeau B, Milad M, Basnakian A, Shields RC, & Alam MA\
 [chemRxiv](https://chemrxiv.org/engage/chemrxiv/public-dashboard)
 
@@ -54,7 +66,7 @@ Ellepola E, Shields RC, Kajfasz JK, Zhang H, Lemos JA, Wu H, & Wen ZT\
 [mSphere](https://journals.asm.org/journal/msphere)
 
 [Genomic analysis of conjugative and chromosomally integrated mobile genetic elements in oral streptococci](https://journals.asm.org/doi/full/10.1128/aem.01360-24)\
-Lee E, Priutt E, Woods S, Quick A, King S, McLellan LK, & Shields RC\
+Lee E, Pruitt E, Woods S, Quick A, King S, McLellan LK, & Shields RC\
 [Applied and Environmental Microbiology](https://aem.asm.org/) 
 
 [Effect of peanut stilbenoids, arachidin-1 and arachidin-3, on *Streptococcus mutans* growth and acid production](https://www.tandfonline.com/doi/full/10.1080/14786419.2024.2302316)\
